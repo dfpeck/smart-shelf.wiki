@@ -1,7 +1,7 @@
 # Database Structure
 <img src="https://github.com/dfpeck/smart-shelf/blob/master/misc/db.svg" width="512px">
 
-There are four tables in the database: [`Items`](./wiki/Database-Structure#Items), [`ItemTypes`](./wiki/Database-Structure#ItemTypes), [`History`](./wiki/Database-Structure#History), and [`EventTypes`](./wiki/Database-Structure#EventTypes). A table to represent individual mats will likely be added to the database when we graduate to a multi-mat system.
+There are four tables in the database: [`Items`](./wiki/Database-Structure#Items), [`ItemTypes`](./wiki/Database-Structure#ItemTypes), [`Mats`](./wiki/Database-Structure#Mats), [`History`](./wiki/Database-Structure#History), and [`EventTypes`](./wiki/Database-Structure#EventTypes). A table to represent individual mats will likely be added to the database when we graduate to a multi-mat system.
 
 ## Items
 A record of all the inventory items that are now or have ever been on some mat in the system. Having only two rows, `Items` is a fairly simple table, with actual details about the item stored in [`History`](.wiki/Database-Structure#History) to prevent data redundancy.
