@@ -14,16 +14,23 @@ A record of all the inventory items that are now or have ever been on some mat i
 These are the types of items that have been placed on mats. For example, if a user places a particular brand of holy hand grenade on a mat, and later places that same brand of holy hand grenade on the same or another mat. The `ItemTypes` record for that brand of holy hand grenade would establish a link between the two items in the database and cut down on data entry for the second holy hand grenade.
 
 ### Columns
-- `typeid` (integer, primary key): Unique identifier.
-- `typename` (string): Human-readable name.
+- `itypeid` (integer, primary key): Unique identifier.
+- `itypename` (varchar): Human-readable name.
 - `iscontainer` (boolean): Whether or not this type of item is a container that can be `REDUCED` and `REFILLED`
+
+## Mats
+This table contains little information, and is mainly used to track which mat a [`History`](./wiki/Database-Structures#History) occurred on.
+
+### Columns
+- `matid` (integer, primary key): Unique identifier.
 
 ## History
 A history of the events that have occurred to a particular item, telling where it is, how much it weights, and so forth.
 
 ### Columns
 - `item` (integer, primary key, foreign key -> [`Items(itemid)`](./wiki/Database-Structure#Items)): The `Items` record related to the event; that is, the item to which this event occurred.
-- `time` (datetime, primary key): Time at which the event occurred.
+- `datetime` (timestamp, primary key): Exact time at which the event occurred.
+- `mat` (integer, foreign key -> [`Mats(matid)`](./wiki/Database-Structures#Mats)): The mat on which the event occurred.
 - `eventtype` (integer, foreign key -> [`EventTypes(eventid)`](./wiki/Database-Structure)): What type of event occurred.
 - `sensor1` (real): The reading of the sensor in Cartesian quadrant I after the event.
 - `sensor2` (real): The reading of the sensor in Cartesian quadrant II after the event.
