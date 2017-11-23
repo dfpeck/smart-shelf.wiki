@@ -52,4 +52,4 @@ The contents of EventTypes are created with the database, and are generally unch
 5) `SLID`: The location of an object on the mat changed without being lifted from the mat.
 
 # SQL Code
-The actual SQL code used to create the database can be found in [`db/common.cpp`](https://github.com/dfpeck/smart-shelf/blob/master/db/common.cpp), stored in constants.
+The actual SQL code used to create the database can be found in [`db/create_tables.sql`](https://github.com/dfpeck/smart-shelf/blob/master/db/create_tables.sql).
