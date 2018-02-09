@@ -39,7 +39,7 @@ A history of the events that have occurred to a particular item, telling where i
 ### Columns
 - `item` (integer, primary key, foreign key -> [`Items(itemid)`](./Database-Structure#items)): The `Items` record related to the event; that is, the item to which this event occurred
 - `datetime` (timestamp, primary key): Exact time at which the event occurred
-- `mat` (integer, foreign key -> [`Mats(matid)`](./Database-Structures#mats)): The mat on which the event occurred
+- `mat` (integer, foreign key -> [`Mats(matid)`](./Database-Structure#mats)): The mat on which the event occurred
 - `eventtype` (integer, foreign key -> [`EventTypes(eventid)`](./Database-Structure#eventtypes)): What type of event occurred
 - `sensors` (array): The change in sensor readings produced by the event
 - `x` (real): The x-coordinate of the item after the event
