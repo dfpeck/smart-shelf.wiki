@@ -4,12 +4,6 @@
 - Generally pattern code style after Java conventions, as the majority of our code
   is in Java.
 
-## ~~Makefile~~ ##
-- ~~Include binaries/executables in the BIN variable.~~
-- ~~Include *all* recipes as dependencies to the `all` recipe, except `all` itself
-  (obviously).~~
-- Why did we even have a Makefile for a Java project? 
-
 ## Directories and Filenames ##
 - Create subdirectories in the base directory for each major project
   component. The names of these folders should be all lowercase.
