@@ -21,4 +21,4 @@
   attention to case when you name your files.
 
 # Database #
-If needed for development purposes, information about the structure of the main database can be found [here](../Database-Structure)
+If needed for development purposes, information about the structure of the main database can be found [here](../Database-Structure).
