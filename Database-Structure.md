@@ -11,7 +11,7 @@ A record of all the inventory items that are now or have ever been on some mat i
 - `itemtype` (integer, foreign key -> [`ItemTypes(itemtypeid)`](./Database-Structure#itemtypes)): Corresponding `ItemTypes` record
 
 ## ItemTypes
-These are the types of items that have been placed on mats. For example, if a user places a particular brand of holy hand grenade on a mat, and later places that same brand of holy hand grenade on the same or another mat, the `ItemTypes` record for that brand of holy hand grenade would establish a link between the two items in the database and reduce user data entry for second holy hand grenade.
+These are the types of items that have been placed on mats. For example, if a user places a particular brand of holy hand grenade on a mat, and later places that same brand of holy hand grenade on the same or another mat, the two would refer to the same `ItemsTypes` record, and the use would not have to enter as many details to describe the second holy hand grenade.
 
 ### Columns
 - `itemtypeid` (integer, primary key): Unique identifier
